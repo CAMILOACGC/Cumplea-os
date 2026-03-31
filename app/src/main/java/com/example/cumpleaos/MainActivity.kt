@@ -39,8 +39,7 @@ class MainActivity : ComponentActivity() {
                     color = MaterialTheme.colorScheme.background
                 ) {
                     BirthdayGreetingWithMusicAndImage(
-                        message = "¡Feliz Cumpleaños Zully!",
-                        from = "Con todo mi cariño"
+                        message = "¡Feliz Cumpleaños Zully!",from=""
                     )
                 }
             }
